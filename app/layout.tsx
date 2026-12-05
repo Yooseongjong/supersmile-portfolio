@@ -17,19 +17,19 @@ const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' });
 export const metadata: Metadata = {
     metadataBase: new URL('https://www.supersmile.kr'),
     title: {
-        default: 'Supersmile Creative | Cinematic Video Production',
+        default: '슈퍼스마일 | 유튜브 영상 제작 스튜디오',
         template: '%s | Supersmile Creative',
     },
-    description: 'Supersmile Creative is a premier video production agency in Seoul, specializing in cinematic commercials, brand films, and motion graphics that defy gravity.',
-    keywords: ['Production', 'Video', 'Cinematic', 'Creative Agency', 'Seoul', 'Motion Graphics', 'Commercials', 'Brand Films'],
+    description: '유튜브 영상·브랜드 필름·모션그래픽 전문 영상 제작 스튜디오 슈퍼스마일입니다.',
+    keywords: ['유튜브 영상 제작', '영상 제작 스튜디오', '슈퍼스마일', '브랜드 필름', '모션그래픽', '영상 프로덕션', 'Supersmile Creative'],
     authors: [{ name: 'Supersmile Creative' }],
     creator: 'Supersmile Creative',
     openGraph: {
         type: 'website',
         locale: 'ko_KR',
         url: 'https://www.supersmile.kr',
-        title: 'Supersmile Creative | Cinematic Video Production',
-        description: 'We craft cinematic experiences that defy gravity. A new breed of production studio.',
+        title: '슈퍼스마일 | 유튜브 영상 제작 스튜디오',
+        description: '유튜브 영상·브랜드 필름·모션그래픽 전문 영상 제작 스튜디오 슈퍼스마일입니다.',
         siteName: 'Supersmile Creative',
         images: [
             {
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Supersmile Creative',
-        description: 'Deep Dark & Cinematic visual production.',
+        title: '슈퍼스마일 | 유튜브 영상 제작 스튜디오',
+        description: '유튜브 영상·브랜드 필름·모션그래픽 전문 영상 제작 스튜디오 슈퍼스마일입니다.',
         images: ['/assets/og-image.jpg'],
         creator: '@supersmile',
     },
